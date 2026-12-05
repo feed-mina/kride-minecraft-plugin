@@ -1,0 +1,15 @@
+# KRIDE 웹 주소. 예: https://example.com (끝에 / 없이)
+api-base-url: ""
+# KRIDE 서버의 KRIDE_MINECRAFT_SERVER_TOKEN 과 같은 값. 이 파일을 남에게 보여 주지 않는다.
+api-token: ""
+# 블록을 세우는 월드 이름. 없으면 평평한 월드를 새로 만든다.
+world: kride
+# 받침이 깔리는 높이. 평평한 월드의 땅 높이(-61)보다 조금 위다.
+base-y: -60
+# 한 번(1틱)에 놓는 블록 수. 서버가 버벅이면 줄인다.
+blocks-per-tick: 4000
+# 받침 블록. 받은 방법을 받침으로 구분한다.
+floor:
+  located: minecraft:smooth_quartz        # 현장에서 위치로 확인하고 받은 블록
+  visit-check: minecraft:smooth_stone     # 방문 체크로 받은 블록(위치 확인 안 됨)
+  photo: minecraft:light_gray_concrete    # 사진으로 만든 블록

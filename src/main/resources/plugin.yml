@@ -1,0 +1,13 @@
+name: KrideBlocks
+version: '${version}'
+main: dev.kride.minecraft.paper.KridePlugin
+api-version: '1.21'
+description: KRIDE 블록 기념품을 내 자리에 세운다.
+commands:
+  kride:
+    description: KRIDE 계정을 잇거나 내 자리로 간다.
+    usage: /kride [연결 코드]
+permissions:
+  kride.build:
+    description: KRIDE 전시 월드에서 블록을 놓거나 부술 수 있다(운영자용).
+    default: op
