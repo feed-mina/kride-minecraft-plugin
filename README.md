@@ -1,5 +1,11 @@
 # KRIDE 마인크래프트 플러그인
 
+> **이 저장소는 더 쓰지 않습니다 (2026-12-12).**
+> 같은 일을 하는 플러그인이 KMovement 저장소 안에 있어 그쪽 하나만 남기기로 했습니다.
+> 앞으로는 [feed-mina/KMovement 의 `subproject/minecraft-plugin`](https://github.com/feed-mina/KMovement/tree/main/subproject/minecraft-plugin) 을 씁니다.
+> 이 저장소의 플러그인 파일을 게임 서버에 넣지 마세요. KMovement 것과 같은 명령(`/kride`)을 써서 함께 넣으면 부딪힙니다.
+> 아래 내용은 기록으로만 남겨 둡니다.
+
 KRIDE에서 모은 블록 기념품을 마인크래프트 자바 에디션 서버의 내 자리에 세우는 Paper 플러그인입니다.
 
 마인크래프트 공식 제품이 아닙니다. Mojang, Microsoft의 승인을 받았거나 관련이 있는 것이 아닙니다.
